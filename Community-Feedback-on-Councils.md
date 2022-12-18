@@ -90,7 +90,7 @@ In general people want:
     - Economic impact  
 - Foster discussion/debate
 - Help funnel priority issues to SM
-  - councils should be tightly in touch with community sentiment
+  - Councils should be intimately in-touch with community sentiment
 - Communicate directly with SM on a regular basis
   - Discuss issues
   - Get clarity
